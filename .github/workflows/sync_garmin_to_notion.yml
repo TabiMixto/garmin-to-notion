@@ -37,4 +37,3 @@ jobs:
           uv run --no-locked python -m src.workflows.garmin-activities
           uv run --no-locked python -m src.workflows.personal-records
           uv run --no-locked python -m src.workflows.daily-steps
-          uv run --no-locked python -m src.workflows.sleep-data
